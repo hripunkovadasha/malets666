@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /admin/
+Disallow: /style.css
+Disallow: /script.js
+Disallow: /images/
+Allow: /
+
+Sitemap: https://hripunkovadadha.github.io/malets666/sitemap.xml
