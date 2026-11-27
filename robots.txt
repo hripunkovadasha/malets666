@@ -1,7 +1,7 @@
 User-agent: *
 Disallow: /admin/
-Disallow: /style.css
-Disallow: /script.js
+Disallow: /css/
+Disallow: /js/
 Disallow: /images/
 Allow: /
 
